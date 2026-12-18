@@ -32,6 +32,26 @@ código
 O segundo Malware explorado no curso foi o Keylogger; este Malware trabalha com a captura dos dados atráves da digitação do alvo; ou seja; uma vez o script dentro da maquina da vitima, tudo o que for digitado seja em softwares sejam eles na web ou no computador, será gravo em um arquivo txt.
 Um agravante é a possibilidade desta informações serem enviadas por E-mail para o alvo, que utiliza um segundo script, também criado em Python, para receber dados de maneira continua.
 
+#Criação
+
+Como vimos com o Ransoware; o Keylogger também tem seu script em Python.
+<img width="616" height="982" alt="Captura de tela 2026-12-18 180013" src="https://github.com/user-attachments/assets/5a807f4b-108a-4926-9f74-2a5619d753ba" />
+
+
+Ativamos o código via terminal, e então começa a captura dos dados via teclado.
+<img width="1606" height="837" alt="Captura de tela 2026-12-18 180501" src="https://github.com/user-attachments/assets/fa68d81b-5c59-4a00-abfc-bd2cbe038b77" />
+
+
+
+os dados digitados, imediatamenta aparecem em um arquivo.txt criado pelo script.
+<img width="1605" height="702" alt="Captura de tela 2026-12-18 180523" src="https://github.com/user-attachments/assets/16cd9783-a48f-4cc5-ba81-16a005d687f0" />
+
+
+
+Vimos um pouco de como esse Malwares são criados; e seu poder destrutivo; seja o Ransoware com o roubo de dados e depois criptografia; seja o Keylogger com seu roubo de dados atráves da digitação do alvo. Todos devem ter cuidado com os sites que acessam e arquivos que baixam, pois até o mais inofensivo dos sites, pode ter um Malware com capacidades de roubar dados ou te espionar, que certamente seria uma dor de cabeça enorme.
+
+Finalizo agradecendo a DIO por esse oportunidade de ingressar nessa nova área de cybersec, é tudo muito novo para mim, inclusive o GITHUB, mas com o tempo pego o jeito. Até o próximo reposiório.
+
 
 
 
