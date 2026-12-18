@@ -19,4 +19,8 @@ Um Ransoware pode estar escondido em arquivos na web que aparentam ser de organi
 
 Estes são alguns cuidados que devemos tomar, seja profissionais da área ou não.
 
+#Processo de criação
+
+<img width="992" height="1026" alt="Captura de tela 2026-12-18 174538" src="https://github.com/user-attachments/assets/f2994342-6437-43e0-9147-bc37f415e7f6" />
+
 
