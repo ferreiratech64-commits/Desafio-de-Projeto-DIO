@@ -21,6 +21,19 @@ Estes são alguns cuidados que devemos tomar, seja profissionais da área ou nã
 
 #Processo de criação
 
+código
+
 <img width="992" height="1026" alt="Captura de tela 2026-12-18 174538" src="https://github.com/user-attachments/assets/f2994342-6437-43e0-9147-bc37f415e7f6" />
+
+
+
+
+## Malware 2- Keylogger
+O segundo Malware explorado no curso foi o Keylogger; este Malware trabalha com a captura dos dados atráves da digitação do alvo; ou seja; uma vez o script dentro da maquina da vitima, tudo o que for digitado seja em softwares sejam eles na web ou no computador, será gravo em um arquivo txt.
+Um agravante é a possibilidade desta informações serem enviadas por E-mail para o alvo, que utiliza um segundo script, também criado em Python, para receber dados de maneira continua.
+
+
+
+
 
 
